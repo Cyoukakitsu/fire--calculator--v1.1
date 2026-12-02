@@ -30,10 +30,11 @@ function SituationCard({
         <div className="px-6 py-6 space-y-5">
           {/* Current Age */}
           <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-5">
-            <label className="text-sm font-medium text-muted-foreground sm:w-44 sm:text-right shrink-0">
+            <label htmlFor="currentAge" className="text-sm font-medium text-muted-foreground sm:w-44 sm:text-right shrink-0">
               Current Age
             </label>
             <input
+              id="currentAge"
               type="number"
               name="currentAge"
               min="0"
@@ -47,10 +48,11 @@ function SituationCard({
 
           {/* Simulation Age */}
           <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-5">
-            <label className="text-sm font-medium text-muted-foreground sm:w-44 sm:text-right shrink-0">
+            <label htmlFor="targetAge" className="text-sm font-medium text-muted-foreground sm:w-44 sm:text-right shrink-0">
               Simulation Age
             </label>
             <input
+              id="targetAge"
               type="number"
               name="targetAge"
               min="0"
@@ -64,7 +66,7 @@ function SituationCard({
 
           {/* Current Savings */}
           <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-5">
-            <label className="text-sm font-medium text-muted-foreground sm:w-44 sm:text-right shrink-0">
+            <label htmlFor="currentSavings" className="text-sm font-medium text-muted-foreground sm:w-44 sm:text-right shrink-0">
               Current Savings
             </label>
             <div className="flex items-center w-full sm:flex-1">
@@ -72,6 +74,7 @@ function SituationCard({
                 ¥
               </span>
               <input
+                id="currentSavings"
                 type="number"
                 name="currentSavings"
                 min="0"
@@ -98,7 +101,7 @@ function SituationCard({
         <div className="px-6 py-6 space-y-5">
           {/* Target Spending */}
           <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-5">
-            <label className="text-sm font-medium text-muted-foreground sm:w-44 sm:text-right shrink-0 leading-tight">
+            <label htmlFor="annualSpending" className="text-sm font-medium text-muted-foreground sm:w-44 sm:text-right shrink-0 leading-tight">
               Post-FIRE Annual Spending
             </label>
             <div className="flex items-center w-full sm:flex-1">
@@ -106,6 +109,7 @@ function SituationCard({
                 ¥
               </span>
               <input
+                id="annualSpending"
                 type="number"
                 name="annualSpending"
                 min="0"
@@ -119,7 +123,7 @@ function SituationCard({
 
           {/* Inflation Rate */}
           <div className="flex flex-col sm:flex-row sm:items-start gap-3 sm:gap-5">
-            <label className="text-sm font-medium text-muted-foreground sm:w-44 sm:text-right shrink-0 sm:pt-1">
+            <label htmlFor="inflationRate" className="text-sm font-medium text-muted-foreground sm:w-44 sm:text-right shrink-0 sm:pt-1">
               Annual Inflation
             </label>
             <div className="flex flex-col w-full sm:flex-1 gap-1">
@@ -129,6 +133,7 @@ function SituationCard({
                 <span className="font-mono text-xs text-muted-foreground">10%</span>
               </div>
               <input
+                id="inflationRate"
                 type="range"
                 name="inflationRate"
                 min={0}

@@ -51,7 +51,7 @@ function ResultSection({ result, inputs, resultRef }: ResultSectionProps) {
               <p className="font-mono text-xs tracking-[0.2em] uppercase opacity-50 mb-1">
                 FIRE Age
               </p>
-              <p className="text-[6rem] md:text-[8rem] font-bold tracking-tighter leading-none">
+              <p data-testid="fire-age-value" className="text-[6rem] md:text-[8rem] font-bold tracking-tighter leading-none">
                 {result.fireAge}
               </p>
             </div>
@@ -62,7 +62,7 @@ function ResultSection({ result, inputs, resultRef }: ResultSectionProps) {
                 <p className="font-mono text-xs tracking-[0.2em] uppercase opacity-50 mb-1">
                   Years to FIRE
                 </p>
-                <p className="text-3xl font-bold text-accent">
+                <p data-testid="years-to-fire-value" className="text-3xl font-bold text-accent">
                   {yearsToFire}
                   <span className="text-base font-normal opacity-60 ml-1">yrs</span>
                 </p>
